@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Instagram Clicker</string>
+    <string name="accessibility_description">Erkennt Instagram-Like-Schaltflächen und bedient den Feed auf ausdrücklichen Startbefehl.</string>
+</resources>
